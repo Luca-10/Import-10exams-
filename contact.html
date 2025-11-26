@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Import&lt;10exams&gt; — Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="site-title">Import&lt;10exams&gt;</div>
+      <div class="controls">
+        <button id="themeToggle6" class="icon-btn" aria-label="Toggle theme">🌓</button>
+        <button id="hamburger6" class="hamburger" aria-label="Meniu">☰</button>
+      </div>
+    </div>
+    <nav class="main-nav" id="mainNav6">
+      <a href="index.html" class="nav-link">Acasă</a>
+      <a href="materials.html" class="nav-link">Materiale</a>
+      <a href="admitere.html" class="nav-link">Admitere</a>
+      <a href="olimpiada.html" class="nav-link">Olimpiadă</a>
+      <a href="simulari.html" class="nav-link">Simulări</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container content animate-up">
+      <h2>Contact</h2>
+
+      <div class="profile card">
+        <h3>Lobont Luca</h3>
+        <p><strong>Programator</strong> cu experiență în dezvoltare web, algoritmi și sisteme —
+           și <strong>Formator Educațional</strong> pasionat de pregătirea elevilor pentru performanță la Bac, Admitere și Olimpiadă.</p>
+        <p>Experiență: proiecte web, sesiuni de pregătire, concursuri și mentoring.</p>
+      </div>
+
+      <form id="contactForm" class="card contact-form">
+        <label>Nume</label>
+        <input id="cname" type="text" required>
+
+        <label>Email</label>
+        <input id="cemail" type="email" required>
+
+        <label>Mesaj</label>
+        <textarea id="cmessage" rows="5" required></textarea>
+
+        <div style="margin-top:12px;">
+          <button type="submit" class="btn">Trimite</button>
+          <span id="cfStatus" style="margin-left:12px;color:var(--muted)"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>Import&lt;10exams&gt; — 2025</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
